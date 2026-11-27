@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.wav
+*.srt
+*.pyc
+*.audio
+*.practice
+*.mp3
+*.m4a
+*.flac
